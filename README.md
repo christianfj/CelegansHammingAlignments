@@ -7,7 +7,7 @@ The comparison is exhaustive, not a heuristic, and runs in parallel on all proce
 **What it was used for.** The piRNAi app designs synthetic guide piRNAs that are specific to one gene. For that, every possible 20-mer of every
 *C. elegans* and *C. briggsae* protein-coding transcript was compared with all 20-mers of all transcripts, and its distance to the closest other
 sequence was recorded. This took about three days on a university cluster with 400 threads (Priyadarshini *et al.*, 2022, Supplementary Discussion).
-The result is the `DataBase` folder of the [piRNAi](https://github.com/christianfj/piRNAi) app.
+The results were processed into the `DataBase` folder of the [piRNAi](https://github.com/christianfj/piRNAi) app (scripts in its `src` folder).
 
 * Paper: Priyadarshini, M., Ni, J.Z., Vargas-Velazquez, A.M., Gu, S.G. and Frøkjær-Jensen, C. *Reprogramming the piRNA pathway for multiplexed and
   transgenerational gene silencing in C. elegans.* Nat Methods 19, 187-194 (2022). [doi:10.1038/s41592-021-01369-z](https://doi.org/10.1038/s41592-021-01369-z)
