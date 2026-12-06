@@ -1,0 +1,30 @@
+{
+  "title": "CelegansHammingAlignments: exhaustive Hamming-distance counts of short sequences, in parallel (C++)",
+  "upload_type": "software",
+  "description": "<p>Two C++ programs (OpenMP) that report, for every query sequence, the number of dictionary words at Hamming distance 0 to 4. They were used to find, for every 20-mer of the <i>C. elegans</i> and <i>C. briggsae</i> transcripts, the distance to the closest other sequence, which is the specificity of the guide piRNAs in the piRNAi app (Priyadarshini et al. 2022, Nature Methods 19:187-194). Written by Amhed M. Vargas-Velazquez in the Fr&oslash;kj&aelig;r-Jensen laboratory (KAUST); archived by Christian Fr&oslash;kj&aelig;r-Jensen. This release adds a README that states what the programs output (checked against a brute-force count) and a test.</p>",
+  "creators": [
+    {
+      "name": "Vargas-Velazquez, Amhed M.",
+      "affiliation": "King Abdullah University of Science and Technology (KAUST)"
+    },
+    {
+      "name": "Frøkjær-Jensen, Christian",
+      "affiliation": "King Abdullah University of Science and Technology (KAUST)"
+    }
+  ],
+  "license": "GPL-3.0-only",
+  "keywords": [
+    "C. elegans",
+    "piRNA",
+    "Hamming distance",
+    "sequence specificity"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "10.1038/s41592-021-01369-z",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    }
+  ]
+}
