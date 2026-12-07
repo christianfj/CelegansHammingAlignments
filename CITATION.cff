@@ -13,6 +13,14 @@ authors:
     email: "christianfj@gmail.com"
 license: GPL-3.0-only
 repository-code: "https://github.com/christianfj/CelegansHammingAlignments"
+doi: 10.5281/zenodo.24916117
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24916118
+    description: "Version 1.0.0"
+  - type: doi
+    value: 10.5281/zenodo.24916117
+    description: "All versions (always the latest)"
 abstract: >-
   Two C++ programs (OpenMP) that report, for every query sequence, the number of dictionary words at Hamming distance 0 to 4.
   They were used to find, for every 20-mer of the C. elegans and C. briggsae transcripts, the distance to the closest other sequence,

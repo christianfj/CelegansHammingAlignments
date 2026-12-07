@@ -51,3 +51,7 @@ record by Christian Frøkjær-Jensen; the source files are unchanged. Contact: C
 
 ## Licence and citation
 GNU General Public License v3.0, see [LICENSE](LICENSE). Please cite the paper above (GitHub's "Cite this repository" button gives it).
+
+To cite the software itself (the archived code, with its metadata):
+* version 1.0.0 (released 2026-12-07): [10.5281/zenodo.24916118](https://doi.org/10.5281/zenodo.24916118)
+* all versions (this DOI always points to the latest): [10.5281/zenodo.24916117](https://doi.org/10.5281/zenodo.24916117)
